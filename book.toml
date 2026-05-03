@@ -1,0 +1,10 @@
+[book]
+authors = ["AI Myanmar Community"]
+language = "my"
+multilingual = false
+src = "src"
+title = "AI Agent သင်ယူလမ်းညွှန် - Myanmar Edition"
+
+[output.html]
+default-theme = "rust"
+preferred-dark-theme = "ayu"
